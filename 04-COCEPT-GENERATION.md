@@ -27,5 +27,14 @@
 |    05    | switching on\off |   button      | mobile sensor | remote control| voice control      |  
 
 
+## 4.3 SELECTION OF MEANS FOR EACH CONCEPTS 
+
+| SUBFUNCTION    |  CONCEPT 01  |  CONCEPT 02   |  CONCEPT 03   |  CONCEPT 04    |
+| ------------   | ------------ | ------------  | ------------- | -------------  |
+| movement method|     wheel    |   wheel       |   rolling     |    wheel       |
+| controlling    |remote control| rc controller |remote control |    rc control  |
+|  sensor        |  arduino     |    arduino    |   aurdino     |    arduino     |
+| motor type     |   dc motor   |  dc motor     | servo motor   |    ac motor    |
+|switching on/off|   button     | mobile sensor | voice control |    button      |     
 
    

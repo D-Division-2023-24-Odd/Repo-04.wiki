@@ -11,9 +11,7 @@
 |          |                                         |    checking the food is available or not| 
 |          |                                         |     setting the time for pet            |
 |          |                                         |     camera campatibility                |    
-|          |                                         |                                         |          
-
-
+|          |                                         |                                         | 
 
 
 ## 4.2 MORPHOLOGICAL CHART :-

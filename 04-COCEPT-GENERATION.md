@@ -13,6 +13,32 @@
 |          |                                         |     camera campatibility                |    
 |          |                                         |                                         | 
 
+# FUNCTI0NAL CHART 
+
+![image](https://github.com/D-Division-2023-24-Odd/Repo-04/assets/146410116/c91be7f7-a79e-4a3a-be7a-cf2dd8008d82)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 4.2 MORPHOLOGICAL CHART :-
 

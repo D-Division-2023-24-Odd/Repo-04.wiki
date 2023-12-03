@@ -37,21 +37,21 @@
 
 | STORE THE FOOD    |   WITHDRAW THE FOOD   |  INDICATION   |   SUBSYSTEM 04    |
 | ----------------- | --------------------- | ------------- | ----------------- |
-|  SPATIAL          |                       |               |                   |
-|   DATA            |                       |               |                   |
-|   MATERIAL        |                       |               |                   |
+|  SPATIAL          |            0          |       0       |        0          |
+|   DATA            |            0          |       0       |        1          |
+|   MATERIAL        |            1          |       1       |        0          |
 
 | STORE THE FOOD    |   WITHDRAW THE FOOD   |  INDICATION   |   SUBSYSTEM 04    |
 | ----------------- | --------------------- | ------------- | ----------------- |
-|  SPATIAL          |                       |               |                   |
-|   DATA            |                       |               |                   |
-|   MATERIAL        |                       |               |                   |
+|  SPATIAL          |           1           |       0       |          0        |
+|   DATA            |           1           |       1       |          0        |
+|   MATERIAL        |           0           |       0       |          0        |
 
 | STORE THE FOOD    |   WITHDRAW THE FOOD   |  INDICATION   |   SUBSYSTEM 04    |
 | ----------------- | --------------------- | ------------- | ----------------- |
-|  SPATIAL          |                       |               |                   |
-|   DATA            |                       |               |                   |
-|   MATERIAL        |                       |               |                   |
+|  SPATIAL          |             0         |      0       |         0         |
+|   DATA            |             0         |       0      |         0         |
+|   MATERIAL        |             1         |        1     |         1         |
 
 | STORE THE FOOD    |   WITHDRAW THE FOOD   |  INDICATION   |   SUBSYSTEM 04    |
 | ----------------- | --------------------- | ------------- | ----------------- |

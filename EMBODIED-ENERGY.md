@@ -3,8 +3,7 @@ DC MOTOR SELECTION
 
 
 
-![WhatsApp Image 2024-02-16 at 09 26 13_41ba4a2b](https://github.com/D-Division-2023-24-Odd/Repo-04/assets/146410116/143a278a-c26e-4819-b409-0dafd68b3ca8)
-
+![WhatsApp Image 2024-02-16 at 10 09 23_31c88d8e](https://github.com/D-Division-2023-24-Odd/Repo-04/assets/146410116/f1a8a4e1-a0d0-448f-8cb5-3e8ce9ef0396)
 
 
 
